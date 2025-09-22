@@ -1,0 +1,33 @@
+body{
+    background-color: #23343E;
+    font-family: sans-serif;
+}
+.signup .inner{
+    background-color: #23343E;
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+.signup .inner input::placeholder {
+    color: #B6B6B6;
+}
+.signup .inner p {
+    color: #fff;
+}
+.signup .inner p a{
+    color: #fff;
+    text-decoration: none;
+}
+.signup .row{
+    width: 65%;
+}
+.signup .inner input{
+    color: #fff;
+}
+.signup .inner input.form-control:focus {
+    box-shadow: none
+}
+.signup .inner a:hover{
+    text-decoration: underline;
+}
+.signup .inner button.btn:hover{
+    color: #fff;
+}

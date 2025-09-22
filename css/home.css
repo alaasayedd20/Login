@@ -1,0 +1,25 @@
+body{
+    font-family: sans-serif;
+    background-color: #23343E;
+    height: 100vh;
+}
+.nav{
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+.nav button.btn{
+    color: #b6b6b6;
+}
+.nav button.btn:hover{
+    color: #fff;
+}
+
+header{
+    
+}
+.home{
+    /* height: max-content; */
+}
+.home .content{
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+
+}

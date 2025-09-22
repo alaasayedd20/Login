@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Signup</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/all.min.css">
+        <link rel="stylesheet" href="css/signup.css">
+        
+    </head>
+
+    <body>
+
+      <div class="signup">
+        <div class="container">
+          <div class="row m-auto">
+            <div class="col-12">
+              <div class="inner p-5 my-5 text-center">
+                <h1 class="text-info">Smart Login System</h1>
+                <input id="userName" class=" bg-transparent my-3 form-control" type="text" placeholder="Enter your name">
+                <p id="msgValidationName" class="alert alert-danger d-none">Invalid</p>
+                <input id="userEmail" class=" bg-transparent my-3 form-control" type="email" placeholder="Enter your email">
+                <p id="msgValidationEmail" class="alert alert-danger d-none">Invalid</p>
+                <input id="userPass" class="bg-transparent my-3 form-control" type="password" placeholder="Enter your password">
+                <p id="required" class="text-danger d-none">All inputs is required</p>
+                <p id="wrongData" class="text-danger d-none">email already exists</p>
+                <p id="rightData" class="text-success d-none">Success</p>
+                <button id="signup" class="btn btn-outline-info my-3 w-100">Sign Up</button>
+                <p>You have an account? <a href="index.html">Signin</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script src="js/bootstrap.bundle.min.js"></script>
+      <script src="js/signup.js"></script>
+    </body>
+</html>
